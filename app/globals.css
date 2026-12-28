@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  --bg: #08152b;
+  --panel: #101e37;
+  --line: #273955;
+  --accent: #c6ff32;
+  --text: #f4f7ff;
+  --muted: #a0aec4;
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Inter Variable", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 280px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-body); }
+button, input, select, textarea { font: inherit; }
+button, input, select, textarea, a { -webkit-tap-highlight-color: transparent; }
+button, a { touch-action: manipulation; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { color: var(--bg); background: var(--accent); }
